@@ -15,7 +15,7 @@
       src="src/scripts/main.js"
       defer
     ></script>
-    <link rel="stylesheet" crossorigin href="/layout_landing-page/assets/index-DCMStUbg.css">
+    <link rel="stylesheet" crossorigin href="https://viktoriia-formahei.github.io/layout_landing-page/assets/index-Bkhokfup.css">
   </head>
   <!-- #endregion -->
   <body class="page__body">
@@ -26,7 +26,7 @@
           class="top-bar__logo">
         </a>
         <div class="header__icons">
-          <a href="#" class="icon icon--phone"></a>
+          <a href="tel:+1 212-535-7710" class="icon icon--phone"></a>
           <a href="#menu" class="icon icon--menu"></a>
         </div>
       </div>
@@ -83,33 +83,33 @@
     </aside>
 
     <main class="main">
-      <section class="museum-hours">
+      <section class="museum-hours" id="about-us">
         <article class="museum-info">
-          <div class="museum-info__container">
-            <h4 class="museum-info__label">Plan your visit</h4>
-            <h2 class="museum-info__title section-title--align--left">Museum hours</h2>
-          </div>
-          <div class="museum-info__container">
+          <h4 class="museum-info__label">Plan your visit</h4>
+
+          <h2 class="museum-info__title section-title--align--left">Museum hours</h2>
+          <div class="museum-hours__content">
             <h3 class="location__name">The Met Fifth Avenue</h3>
-            <dl class="location__hours">
-              <dt class="location__time">10 am - 5 pm</dt>
-              <dd>Sun, Mon, Tue, Thu</dd>
-              <dt class="location__time">10 am - 9 pm</dt>
-              <dd>Fri, Sat</dd>
-              <dt class="location__time">Closed</dt>
-              <dd>Wed</dd>
-            </dl>
+
+            <ul class="location__list">
+              <li class="location__time">10 am - 5 pm</li>
+              <li>Sun, Mon, Tue, Thu</li>
+              <li class="location__time">10 am - 9 pm</li>
+              <li>Fri, Sat</li>
+              <li class="location__time">Closed</li>
+              <li>Wed</li>
+            </ul>
+
             <h3 class="location__closed-title">Closed on</h3>
             <p class="location__closed-text">Thanksgiving Day, Dec 25, Jan 1, and the first Monday in May.</p>
-
             <h3 class="location__name">The Met Cloisters</h3>
 
-            <dl class="location__hours">
-              <dt class="location__time">10 am – 4.30 pm</dt>
-              <dd>Thu - Tue</dd>
-              <dt class="location__time">Closed on</dt>
-              <dd>Wen</dd>
-            </dl>
+            <ul class="location__list">
+              <li class="location__time">10 am – 4.30 pm</li>
+              <li>Thu - Tue</li>
+              <li class="location__time">Closed</li>
+              <li>Wen</li>
+            </ul>
 
             <h3 class="location__closed-title">Closed on</h3>
             <p class="location__closed-text">Thanksgiving Day, Dec 25, Jan 1</p>
@@ -118,86 +118,136 @@
         </article>
       </section>
 
-      <section class="now-on-view">
-        <h2 class="section-title">Now On View</h2>
-        <p class="section-description">Explore exhibition gallery guides, videos, articles, and more.</p>
+      <section class="now-on-view" id="now-on-view">
+        <div class="now-on-view__header">
+          <h2 class="section-title" id="now-on-view-title">Now On View</h2>
+          <p class="section-description">
+            Explore exhibition gallery guides, videos, articles, and more.
+          </p>
+        </div>
 
-        <article class="now-on-view__article">
+        <div class="now-on-view__wrapper">
+          <article class="card">
+            <div class="card__photos">
+              <a href="#" class="card__link card__link-wide">
+                <img src="https://viktoriia-formahei.github.io/layout_landing-page/assets/now-on-view-1-5pFcTq8y.png"
+                alt="Cover of the exhibition catalog A New Look at Old Masters"
+                class="card__photo photo-left-position" loading="lazy">
+              </a>
+              <a href="#" class="card__link card__link-square">
+                <img src="https://viktoriia-formahei.github.io/layout_landing-page/assets/now-on-view-2-DdtEtcmy.png"
+                alt="Portrait of a man in a white ruff collar"
+                class="card__photo" loading="lazy">
+              </a>
+            </div>
+            <h3 class="card__title">A New Look at Old Masters</h3>
+            <p class="card__date">December 12, 2020 – Through Spring 2023</p>
+          </article>
 
-          <a href="#" class="now-on-view__link">
-            <img src="/layout_landing-page/assets/now-on-viev-first-photo-BTxyjgnQ.png" alt="#"
-          class="now-on-view__photo">
-          </a>
+          <article class="card">
+            <div class="card__photos card__photos-3">
+              <a href="#" class="card__link card__link-square card__link-square-3">
+                <img
+                src="https://viktoriia-formahei.github.io/layout_landing-page/assets/now-on-view-3-CaPpiL0f.png"
+                class="card__photo"
+                alt="Painting of a seated bodhisattva">
+              </a>
+              <a href="#" class="card__link card__link-square card__link-square-3">
+                <img
+                src="https://viktoriia-formahei.github.io/layout_landing-page/assets/now-on-view-4-BH1nCIGr.png"
+                class="card__photo"
+                alt="Mandala painting">
+              </a>
+              <a href="#" class="card__link card__link-square card__link-square-3">
+                <img
+                src="https://viktoriia-formahei.github.io/layout_landing-page/assets/now-on-view-5-CJPClQJW.png"
+                class="card__photo"
+                alt="Tibetan thangka painting">
+              </a>
+            </div>
+            <h3 class="card__title">Bodhisattvas of Wisdom, Compassion, and Power</h3>
+            <p class="card__date">March 27, 2021 – October 30, 2022</p>
+          </article>
 
-          <a href="#" class="now-on-view__link">
-            <img src="/layout_landing-page/assets/now-on-viev-second-photo-B4cLaP9j.png" alt="#"
-          class="now-on-view__photo">
-          </a>
+          <article class="card">
+            <div class="card__photos">
+              <a href="#" class="card__link card__link-square">
+                <img src="https://viktoriia-formahei.github.io/layout_landing-page/assets/now-on-view-6-DdwEZzOu.png" alt="Gilded decorative objects in a gallery display" class="card__photo" loading="lazy">
+              </a>
+              <a href="#" class="card__link card__link-wide">
+                <img src="https://viktoriia-formahei.github.io/layout_landing-page/assets/now-on-view-7-xfn-hoHU.png" alt="Porcelain figurine of a dancing woman"
+                class="card__photo photo-right-position" loading="lazy">
+              </a>
+            </div>
+            <h3 class="card__title">Inspiring Walt Disney: The Animation of French Decorative Arts</h3>
+            <p class="card__date">December 10, 2021 – March 6, 2022</p>
+          </article>
+        </div>
 
-          <h3 class="now-on-view__title-photos">A New Look at Old Masters</h3>
-          <p class="now-on-view__category">December 12, 2020 – Through Spring 2023</p>
-
-          <a href="#" class="now-on-view__link">
-            <img src="/layout_landing-page/assets/now-on-viev-third-photo-CaPpiL0f.png" alt="#"
-          class="now-on-view__photo">
-          </a>
-          <a href="#" class="now-on-view__link">
-            <img src="/layout_landing-page/assets/now-on-viev-forth-photo-BH1nCIGr.png" alt="#"
-          class="now-on-view__photo">
-          </a>
-          <a href="#" class="now-on-view__link">
-            <img src="/layout_landing-page/assets/now-on-viev-seventh-photo-DGvvqANp.png" alt="#"
-          class="now-on-view__photo">
-          </a>
-
-          <h3 class="now-on-view__title-photos">Bodhisattvas of Wisdom, Compassion, and Power</h3>
-          <p class="now-on-view__category">March 27, 2021 – October 30, 2022</p>
-
-          <a href="#" class="now-on-view__link">
-            <img src="/layout_landing-page/assets/now-on-viev-fiveth-photo-Bm6kpkcY.png" alt="#"
-          class="now-on-view__photo">
-          </a>
-          <a href="#" class="now-on-view__link">
-            <img src="/layout_landing-page/assets/now-on-viev-sixth-photo-CC-Qjnen.png" alt="#"
-          class="now-on-view__photo">
-          </a>
-          <h3 class="now-on-view__title-photos">Inspiring Walt Disney: The Animation of French Decorative Arts</h3>
-          <p class="now-on-view__category">December 10, 2021 – March 6, 2022</p>
-
-          <a href="exhibitions.html" class="button">View all exhibitions</a>
-        </article>
+        <a href="#now-on-view" class="card__button">View all exhibitions</a>
       </section>
 
-      <section class="more-to-explore">
+      <section class="more-to-explore" id="explore-online">
         <h2 class="section-title">More to Explore Online</h2>
-        <article class="museum-info">
-          <ul class="more-to-explore__list">
-            <li class="more-to-explore__item">
-              <img src="/layout_landing-page/assets/collection-sreas-DkcTiDWp.png" alt="#">
-              <h3 class="more-to-explore__title-collection-areas">Collection Areas</h3>
-              <p class="more-to-explore__text-collection-areas">These collection areas study, exhibit, and care for the objects in The Met collection.</p>
-            </li>
-            <li class="more-to-explore__item">
-              <img src="/layout_landing-page/assets/photo-travel-BNbac5NL.png" alt="#">
-              <h3 class="more-to-explore__title-collection-areas">Travel</h3>
-              <p class="more-to-explore__text-collection-areas">Travel with The Met connects the Museum's wide and diverse audience to art, inspiration, and historical perspective.</p>
-            </li>
-            <li class="more-to-explore__item">
-              <img src="/layout_landing-page/assets/virtual-group-tours-photo-BvHonK8f.png" alt="#">
-              <h3 class="more-to-explore__title-collection-areas">Virtual group tours</h3>
-              <p class="more-to-explore__text-collection-areas"> Request a guided tour, reserve admission and lead your own small group, or request a live virtual tour led by a Museum guide.</p>
-            </li>
-          </ul>
+
+        <article class="product">
+          <img src="https://viktoriia-formahei.github.io/layout_landing-page/assets/collection-sreas-DkcTiDWp.png"
+          alt="Collection Areas"
+          class="product-photo">
+          <h3 class="product-title">Collection Areas</h3>
+          <p class="product-text">These collection areas study, exhibit, and care for the objects in The Met collection.</p>
+        </article>
+        <article class="product">
+          <img src="https://viktoriia-formahei.github.io/layout_landing-page/assets/photo-travel-BNbac5NL.png"
+          alt="Travel"
+          class="product-photo">
+          <h3 class="product-title">Travel</h3>
+          <p class="product-text">Travel with The Met connects the Museum's wide and diverse audience to art, inspiration, and historical perspective.</p>
+        </article>
+        <article class="product">
+          <img src="https://viktoriia-formahei.github.io/layout_landing-page/assets/virtual-group-tours-photo-BvHonK8f.png"
+          alt="Virtual group tours"
+          class="product-photo">
+          <h3 class="product-title">Virtual group tours</h3>
+          <p class="product-text"> Request a guided tour, reserve admission and lead your own small group, or request a live virtual tour led by a Museum guide.</p>
         </article>
       </section>
 
-      <section class="contact-us">
+      <section class="contact-us" id="contacts">
         <h2 class="section-title">Contact us</h2>
-        <article class="museum-info"></article>
+        <div class="contact__locations">
+          <article class="location location--1">
+            <h3 class="location__name">The Met Fifth Avenue</h3>
+            <p class="location__label">Phone</p>
+            <a href="tel:+1 212-535-7710" class="location__value location-number">+1 212-535-7710</a>
+            <p class="location__label">Address</p>
+            <p class="location__value">1000 Fifth Avenue New York, NY 10028</p>
+          </article>
+
+          <article class="location location--2">
+            <h3 class="location__name">The Met Cloisters</h3>
+            <p class="location__label">Phone</p>
+            <a href="tel:+1 212-923-3700" class="location__value location-number">+1 212-923-3700</a>
+            <p class="location__label">Address</p>
+            <p class="location__value">99 Margaret Corbin Drive Fort Tryon Park New York, NY 10040</p>
+          </article>
+        </div>
+
+        <form class="form">
+          <input class="form__field" type="text"
+          name="name" placeholder="Name">
+          <input class="form__field" type="text"
+          name="email" placeholder="Email">
+          <textarea class="form__field form__field--message"
+          name="message" placeholder="Message"></textarea>
+          <a href="#contucts" class="form__button"
+          type="submit">Send</a>
+        </form>
       </section>
     </main>
 
-    <footer></footer>
+    <footer class="footer">
+    </footer>
 
   </body>
 </html>
